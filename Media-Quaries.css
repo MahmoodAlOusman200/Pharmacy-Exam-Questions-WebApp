@@ -1,0 +1,139 @@
+@media only screen and (max-width:750px)
+{
+    nav .navbar
+    {
+        max-height: 80px !important;
+    }
+
+    #NoContent
+    {
+        font-size: 22px
+    }
+    #run-sidebar
+    {
+        width: 50px !important;
+    }
+
+    #logo
+    {
+        width: 90px !important;        
+    }
+    #PH-Gender
+    {
+        width: 60px !important;
+    }
+    
+    #ChangeMode
+    {
+        width: 30px !important;
+    }
+
+    #GoTop
+    {
+        width: 30px !important;
+    }
+
+    .spinner
+    {
+        right: calc(50% - 35px) !important;
+        bottom: calc(30% + 35px)  !important;
+        font-size:25px  !important;
+        width: 70px  !important;
+        height: 70px  !important;
+    }
+
+    .icon
+    {
+        width: 25px !important;
+    }
+}
+
+@media only screen and (max-width:500px)
+{
+    nav .navbar
+    {
+        max-height: 64px !important;
+    }
+
+    #NoContent
+    {
+        font-size: 14px
+    }
+
+    #run-sidebar
+    {
+        width: 40px !important;
+    }
+
+    #logo
+    {
+        width: 72px !important;        
+    }
+    #PH-Gender
+    {
+        width: 48px !important;
+    }
+    
+    #ChangeMode
+    {
+        width: 24px !important;
+    }
+
+    #GoTop
+    {
+        width: 30px !important;
+    }
+
+    .spinner
+    {
+        right: calc(50% - 25px) !important;
+        bottom: calc(30% + 25px)  !important;
+        font-size:20px  !important;
+        width: 50px  !important;
+        height: 50px  !important;
+    }
+
+    .card-title
+    {
+        font-size: 12px !important;
+    }   
+
+    .card-option-span
+    {
+        font-size: 12px !important;
+    }
+
+    .badge 
+    {
+        font-size: 10px !important;
+    }
+
+    .offcanvas-body h5
+    {
+        font-size: 15px !important;
+    }
+
+    .offcanvas-title
+    {
+        font-size: 16px !important;
+    }
+
+    .dropdown-icon
+    {
+        width:18px !important;
+    }
+    .list-group-item
+    {
+        font-size: 13px !important;
+    }
+
+    #ShowResult-btn{
+        padding: 1px !important;
+       
+    }
+
+    .popover-body
+    {
+        font-size: 12px !important;
+    }
+}

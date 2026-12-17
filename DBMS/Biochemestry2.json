@@ -1,0 +1,572 @@
+[
+  {
+    "id": 1,
+    "chapter": "Storage and Expression of Genetic Information",
+    "year": 2026,
+    "question": "DNA polymerase function:",
+    "options": [
+      "Adds nucleotides in 3'→5'",
+      "Adds nucleotides in 5'→3'",
+      "Remove mismatched nuleotids in 5'→3'",
+      "Unwinds the DNA double helix"
+    ],
+    "correctIndex": 1,
+    "page": "سلايد 24 من المقرر, الصورة A",
+    "image": null
+  },
+  {
+    "id": 2,
+    "chapter": "Storage and Expression of Genetic Information",
+    "year": 2026,
+    "question": "Which of the following histones is not found inside the nucleosome core?",
+    "options": [
+      "H2A",
+      "H2B",
+      "H1",
+      "H3"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 30 من المقرر, فقرة Histones and the formation of nucleosomes",
+    "image": null
+  },
+  {
+    "id": 3,
+    "chapter": "Storage and Expression of Genetic Information",
+    "year": 2026,
+    "question": "The enzyme responsible for unwinding DNA:",
+    "options": [
+      "Topoisomerase",
+      "Helicase",
+      "DNA ligase",
+      "Students didn't rememeber this option!"
+    ],
+    "correctIndex": 1,
+    "page": "سلايد رقم 15 من المقرر, فقرة Protiens requeried for DNA strand separation",
+    "image": null
+  },
+  {
+    "id": 4,
+    "chapter": "RNA",
+    "year": 2026,
+    "question": "The base that is not found in RNA is:",
+    "options": [
+      "Adenine",
+      "Guanine",
+      "Cytosine",
+      "Thymine"
+    ],
+    "correctIndex": 3,
+    "page": "سلايد رقم 34 من المقرر, فقرة Protiens required for DNA strand seperation",
+    "image": null
+  },
+  {
+    "id": 5,
+    "chapter": "RNA",
+    "year": 2026,
+    "question": "The number of codes needed to form 3 amino acids:",
+    "options": [
+      "9 codons",
+      "6 codons",
+      "3 codons",
+      "64 codons"
+        ],
+    "correctIndex": 0,
+    "page": "سلايد رقم 47 من المقرر,فقرة Codons",
+    "image": null
+  },
+  {
+    "id": 6,
+    "chapter": "RNA",
+    "year": 2026,
+    "question": "The number of codons formed from nucleotides is:",
+    "options": [
+      "61 codons",
+      "64 codons",
+      "20 codons",
+      "64 codons"
+    ],
+    "correctIndex": 3,
+    "page": "سلايد رقم 47 من المقرر,فقرة Codons",
+    "image": null
+  },
+  {
+    "id": 7,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "All of the following molecules are produced during β-oxidation of fatty acids EXCEPT:",
+    "options": [
+      "NADH",
+      "FADH2",
+      "NADPH",
+      "Acetyl CoA"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 114 من المقرر, فقرة β-oxidation of fatty acids",
+    "image": null
+  },
+  {
+    "id": 8,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "Number of FADH2 produced after β-oxidation of 18 carbon fatty acids are:",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "11"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 119 من المقرر, فقرة Reactions of β-oxidation",
+    "image": null
+  },
+  {
+    "id": 9,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "All of the following statements about ketone bodies are true EXCEPT:",
+    "options": [
+      "They are synthesized in liver",
+      "They spare glucose for brain and red blood cells",
+      "They can be reconverted to acetyl CoA in peripheral tissues",
+      "They need albumin to be carried in blood"
+    ],
+    "correctIndex": 3,
+    "page": "سلايد رقم 123 من المقرر, فقرة Keton Bodies",
+    "image": null
+  },
+  {
+    "id": 10,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "The immediate precursor of prostaglandins is:",
+    "options": [
+      "Cholesterol",
+      "Arachidonic acid",
+      "Linolenic acid",
+      "Palmitic acid"
+    ],
+    "correctIndex": 1,
+    "page": "سلايد رقم 132 من المقرر,فقرة Synthesis of prostaglandins and thromboxanes",
+    "image": null
+  },
+  {
+    "id": 11,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "Which one of the following drugs inhibits phospholipase A2 activity and prevents the synthesis of prostaglandins?",
+    "options": [
+      "Aspirin",
+      "Indomethacin",
+      "Diclofenac",
+      "Cortisol"
+    ],
+    "correctIndex": 3,
+    "page": "سلايد رقم 132 من المقرر, فقرة Inhibition of prostaglandin synthesis",
+    "image": null
+  },
+  {
+    "id": 12,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "All of the following statements are true about cholesterol EXCEPT:",
+    "options": [
+      "Cholesterol is precursor of vitamin D",
+      "Cholesterol is synthesized mainly in liver",
+      "It is very hydrophilic compound",
+      "It consists of 4 fused hydrocarbon rings"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 140 من المقرر, فقرة Synthesis of cholesterol",
+    "image": null
+  },
+  {
+    "id": 13,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "All of the following compounds are necessary for cholesterol synthesis EXCEPT:",
+    "options": [
+      "Carnitine",
+      "NADPH",
+      "Acetyl CoA",
+      "ATP"
+    ],
+    "correctIndex": 0,
+    "page": "سلايد رقم 140 من المقرر, فقرة Synthesis of cholesterol",
+    "image": null
+  },
+  {
+    "id": 14,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "The rate limiting enzyme in cholesterol synthesis is:",
+    "options": [
+      "Thiolase",
+      "HMG CoA synthase",
+      "HMG CoA reductase",
+      "Squalene synthase"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 143 من المقرر, فقرة Regulation of cholesterol synthesis",
+    "image": null
+  },
+  {
+    "id": 15,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "All of the following statements are true about bile acids EXCEPT:",
+    "options": [
+      "Bile acids are synthesized in liver",
+      "Bile acids contain 27 carbons",
+      "Bile acids act as emulsifying agents in intestine",
+      "Bile acids contain no double bonds"
+    ],
+    "correctIndex": 1,
+    "page": "سلايد رقم 145 من المقرر, فقرة Bile acids and bile salts",
+    "image": null
+  },
+  {
+    "id": 16,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "All of the following statements about glucagon are true EXCEPT:",
+    "options": [
+      "Glucagon activates gluconeogenesis",
+      "Glucagon stimulates lipolysis",
+      "Glucagon activates glycogen synthesis",
+      "Glucagon activates glucose-6-phosphatase"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 112 من المقرر, فقرة Activation of hormone-sensitive lipase (HSL)",
+    "image": null
+  },
+  {
+    "id": 17,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "Which one of the following receptors is intracellular receptors?",
+    "options": [
+      "Insulin receptor",
+      "Adrenaline receptor",
+      "Glucagon receptor",
+      "Steroid receptor"
+    ],
+    "correctIndex": 3,
+    "page": "سلايد رقم 137 من المقرر, فقرة Cholesterol and Steriod Metabolism",
+    "image": null
+  },
+  {
+    "id": 18,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "All of the following statements are true about insulin EXCEPT:",
+    "options": [
+      "Insulin stimulates uptake of glucose from blood to tissues",
+      "Insulin promotes protein synthesis",
+      "Insulin stimulates glycogen synthesis",
+      "Insulin stimulates gluconeogenesis"
+    ],
+    "correctIndex": 3,
+    "page": "سلايد رقم 156، 143، 112 من المقرر",
+    "image": null
+  },
+  {
+    "id": 19,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "Which one of the following hormones is amino acid derivative hormone:",
+    "options": [
+      "Testosterone",
+      "Thyroxine",
+      "Cortisol",
+      "FSH"
+    ],
+    "correctIndex": 1,
+    "page": "غير مذكور بشكل صريح في المقرر",
+    "image": null
+  },
+  {
+    "id": 20,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "Pancreatic cells that secrete glucagon are:",
+    "options": [
+      "β-cells",
+      "γ-cells",
+      "μ-cells",
+      "α-cells"
+    ],
+    "correctIndex": 3,
+    "page": "غير مذكور بشكل صريح في المقرر",
+    "image": null
+  },
+  {
+    "id": 21,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "Which one of the following tissues does not contain glucagon receptor?",
+    "options": [
+      "Muscles",
+      "Liver",
+      "Adipose tissue",
+      "Pancreas"
+    ],
+    "correctIndex": 0,
+    "page": "غير مذكور بشكل صريح في المقرر",
+    "image": null
+  },
+  {
+    "id": 22,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "Which of the following tissue can't use fatty acids as a fuel:",
+    "options": [
+      "Heart",
+      "Muscles",
+      "Red blood cell",
+      "Students didn't rememeber this option!"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 113 من المقرر, فقرة Fate of fatty acids",
+    "image": null
+  },
+  {
+    "id": 23,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "Fatty acid synthesis occurs in:",
+    "options": [
+      "Endoplasmic reticulum",
+      "Nucleus",
+      "Mitochondria",
+      "Cytosol"
+    ],
+    "correctIndex": 3,
+    "page": "سلايد رقم 97 من المقرر, فقرة De novo synthesis of fatty acids",
+    "image": null
+  },
+  {
+    "id": 24,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "Immediate precursor for prostaglandins:",
+    "options": [
+      "Arachidonic acid",
+      "Cholesterol",
+      "Linolenic acid",
+      "α-Linolenic acid"
+    ],
+    "correctIndex": 0,
+    "page": "سلايد رقم 129 من المقرر, فقرة Synthesis of prostaglandins and thromboxanes",
+    "image": null
+  },
+  {
+    "id": 25,
+    "chapter": "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)",
+    "year": 2026,
+    "question": "The organ that lacks glucagon receptors:",
+    "options": [
+      "Students didn't rememeber this option!",
+      "Muscles",
+      "Students didn't rememeber this option!",
+      "Students didn't rememeber this option!"
+    ],
+    "correctIndex": 1,
+    "page": "غير مذكور بشكل صريح في المقرر",
+    "image": null
+  },
+  {
+    "id": 26,
+    "chapter": "Plasma Lipoproteins",
+    "year": 2026,
+    "question": "Which one of following lipoproteins is considered a reservoir of apoproteins?",
+    "options": [
+      "LDL",
+      "VLDL",
+      "HDL",
+      "chylomicron"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 160 من المقرر, فقرة Metabolism of HDL",
+    "image": null
+  },
+  {
+    "id": 27,
+    "chapter": "Plasma Lipoproteins",
+    "year": 2026,
+    "question": "Which one of the following sequences places the lipoproteins in the order of most dense to least dense:",
+    "options": [
+      "HDL \\ VLDL \\ chylomicrons \\ LDL",
+      "LDL \\ chylomicrons \\ HDL \\ VLDL",
+      "VLDL \\ chylomicrons \\ LDL \\ HDL",
+      "HDL \\ LDL \\ VLDL \\ chylomicrons"
+    ],
+    "correctIndex": 3,
+    "page": "سلايد رقم 152 من المقرر, فقرة Size and density of lipoprotien particles",
+    "image": null
+  },
+  {
+    "id": 28,
+    "chapter": "Plasma Lipoproteins",
+    "year": 2026,
+    "question": "Which one of the following apolipoproteins activates lipoprotein lipase:",
+    "options": [
+      "Apo B-48",
+      "Apo C-II",
+      "Apo E",
+      "Apo B-100"
+    ],
+    "correctIndex": 1,
+    "page": "سلايد رقم 156 من المقرر, فقرة Degradation of triacylglycerol by lipoprotien lipase",
+    "image": null
+  },
+  {
+    "id": 29,
+    "chapter": "Plasma Lipoproteins",
+    "year": 2026,
+    "question": "Triacylglycerol is produced in the liver and transported from the blood to the tissues via:",
+    "options": [
+      "HDL",
+      "LDL",
+      "VLDL",
+      "CM (Chylomicrons)"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 157 من المقرر, فقرة VLDLs",
+    "image": null
+  },
+  {
+    "id": 30,
+    "chapter": "Plasma Lipoproteins",
+    "year": 2026,
+    "question": "The pattern resulting from reduced chylomicron clearance causes:",
+    "options": [
+      "Type 2",
+      "Type 3",
+      "Type 4",
+      "Type 1 hyperlipidemia"
+    ],
+    "correctIndex": 1,
+    "page": "سلايد رقم 156 من المقرر, فقرة Degradation of triacylglycerol by lipoprotien lipase",
+    "image": null
+  },
+  {
+    "id": 31,
+    "chapter": "Plasma Lipoproteins",
+    "year": 2026,
+    "question": "The conversion of a chylomicron from nascent to mature requires which of the following:",
+    "options": [
+      "Transfer of Apo C-II and Apo E from HDL",
+      "Bile salt",
+      "2-monoacylglycerol",
+      "Lipoprotein lipase"
+    ],
+    "correctIndex": 0,
+    "page": "سلايد رقم 155 من المقرر (المخطط بالمربع رقم 2)",
+    "image": null
+  },
+  {
+    "id": 32,
+    "chapter": "Vitamins",
+    "year": 2026,
+    "question": "Which of the following vitamins is not fat-soluble vitamin?",
+    "options": [
+      "Vitamin K",
+      "Vitamin A",
+      "Vitamin B6",
+      "Vitamin E"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 166 من المقرر, آخر سطر بفقرة ال Overview",
+    "image": null
+  },
+  {
+    "id": 33,
+    "chapter": "Vitamins",
+    "year": 2026,
+    "question": "Which one of the following is necessary for vitamin B12 absorption?",
+    "options": [
+      "Low pH",
+      "High pH",
+      "Intrinsic factor",
+      "High temperature"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 173 من المقرر, فقرة Vitamin B12",
+    "image": null
+  },
+  {
+    "id": 34,
+    "chapter": "Vitamins",
+    "year": 2026,
+    "question": "The most important antioxidant vitamin is:",
+    "options": [
+      "Vitamin B12",
+      "Vitamin D",
+      "Vitamin B1",
+      "Vitamin E"
+    ],
+    "correctIndex": 3,
+    "page": "سلايد رقم 185 من المقرر, فقرة Vitamin E",
+    "image": null
+  },
+  {
+    "id": 35,
+    "chapter": "Vitamins",
+    "year": 2026,
+    "question": "Scurvy is caused by deficiency of:",
+    "options": [
+      "Vitamin C",
+      "Vitamin B6",
+      "Vitamin E",
+      "Vitamin B2"
+    ],
+    "correctIndex": 0,
+    "page": "سلايد رقم 175 من المقرر, فقرة Ascrorbic acid (Vitamin c)",
+    "image": null
+  },
+  {
+    "id": 36,
+    "chapter": "Vitamins",
+    "year": 2026,
+    "question": "Which one of the following vitamins is necessary for clotting factors synthesis?",
+    "options": [
+      "Vitamin E",
+      "Vitamin B2",
+      "Vitamin K",
+      "Vitamin B12"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 184 من المقرر, فقرة Vitamin K",
+    "image": null
+  },
+  {
+    "id": 37,
+    "chapter": "Vitamins",
+    "year": 2026,
+    "question": "The cofactor in transamination reaction is:",
+    "options": [
+      "Vitamin B1",
+      "Vitamin B3",
+      "Vitamin B6",
+      "Vitamin B12"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 176 من المقرر, فقرة Vitamin B6",
+    "image": null
+  },
+  {
+    "id": 38,
+    "chapter": "Plasma Lipoproteins",
+    "year": 2026,
+    "question": "Which of the following apolipoproteins activates lipoprotein lipase?",
+    "options": [
+      "Apo B-48",
+      "Apo E",
+      "Apo C-II",
+      "Apo B-100"
+    ],
+    "correctIndex": 2,
+    "page": "سلايد رقم 156 من المقرر، فقرة Degradation of triacylglycerol by lipoprotein lipase",
+    "image": null
+  }
+]
