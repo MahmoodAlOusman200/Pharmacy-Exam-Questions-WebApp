@@ -205,8 +205,11 @@ function AlertMessage(Title, Content) {
 const ShowResult_btn = document.getElementById("ShowResult-btn")
 ShowResult_btn.addEventListener("click",async()=>{
 
+    const QuestionList = document.getElementById("QuestionList");
+    QuestionList.innerHTML = "";
     const spinner = document.getElementById("spinner");
-    if(document.getElementById("QuestionList").children.length === 0)
+    
+    if(QuestionList.children.length === 0)
     {
         spinner.style.display = "block";
     }
