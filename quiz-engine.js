@@ -125,7 +125,7 @@ function renderSubjectsMenu(subjects) {
       const chId = `ch-${index}-${chIdx}`;
       return `
         <li class="list-group-item list-row option-item cursor-pointer">
-          <input class="form-check-input me-1" type="checkbox" id="${chId}" value="${ch.value}" ${ch.value == "disabled-chapter"? "disabled = true":""}><!--checked-->
+          <input class="form-check-input me-1" type="checkbox" id="${chId}" value="${ch.value}" ${ch.value == "disabled-chapter"? "disabled = true":""} />&nbsp;&nbsp;<!--checked-->
           <label class="form-check-label ${subject.file == "DBMS/Biochemestry2.json"?"chapters-ltr":""}" for="${chId}">${ch.label}</label>
         </li>
       `;
@@ -135,7 +135,7 @@ function renderSubjectsMenu(subjects) {
       const yId = `year-${index}-${yIdx}`;
       return `
         <li class="list-group-item list-row option-item cursor-pointer">
-          <input class="form-check-input me-1" type="radio" name="examYear_${index}" id="${yId}" value="${year}">
+          <input class="form-check-input me-1" type="radio" name="examYear_${index}" id="${yId}" value="${year}" />&nbsp;&nbsp; 
           <label class="form-check-label" for="${yId}">دورة ${year}</label>
         </li>
       `;
@@ -155,7 +155,7 @@ function renderSubjectsMenu(subjects) {
           <!-- حسب كل فصل -->
           <li class="list-group-item option-item cursor-pointer">
             <div class="list-row">
-              <input class="form-check-input me-1 ${(!Array.isArray(subject.chapters) || subject.chapters.length === 0)?"chapter-not-exist":""}" type="radio" name="filterMode_${index}" id="${chapterModeId}" value="chapters"><!--checked-->
+              <input class="form-check-input me-1 ${(!Array.isArray(subject.chapters) || subject.chapters.length === 0)?"chapter-not-exist":""}" type="radio" name="filterMode_${index}" id="${chapterModeId}" value="chapters">&nbsp;&nbsp;<!--checked-->
               <label class="form-check-label" for="${chapterModeId}" data-bs-toggle="collapse" data-bs-target="#${chaptersCollapseId}" aria-expanded="false" aria-controls="${chaptersCollapseId}">
                 <span>حسب كل فصل</span>
                 <img src="Images/Logos/dropdown.png" class= "dropdown-icon ${(!Array.isArray(subject.chapters) || subject.chapters.length === 0)?"d-none":""}">
@@ -171,7 +171,7 @@ function renderSubjectsMenu(subjects) {
           <!-- دورات كاملة -->
           <li class="list-group-item option-item cursor-pointer">
             <div class ="list-row">
-              <input class="form-check-input me-1 ${(!Array.isArray(subject.years) || subject.years.length === 0)?"year-not-exist":""}" type="radio" name="filterMode_${index}" id="${yearModeId}" value="years">
+              <input class="form-check-input me-1 ${(!Array.isArray(subject.years) || subject.years.length === 0)?"year-not-exist":""}" type="radio" name="filterMode_${index}" id="${yearModeId}" value="years">&nbsp;&nbsp;
               <label class="form-check-label" for="${yearModeId}" data-bs-toggle="collapse" data-bs-target="#${yearsCollapseId}" aria-expanded="false" aria-controls="${yearsCollapseId}">
                 <span>دورات كاملة</span>
                 <img src="Images/Logos/dropdown.png" class= "dropdown-icon ${(!Array.isArray(subject.years) || subject.years.length === 0)?"d-none":""}">
