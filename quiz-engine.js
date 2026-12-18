@@ -124,7 +124,7 @@ function renderSubjectsMenu(subjects) {
     const chaptersHtml = subject.chapters.map((ch, chIdx) => {
       const chId = `ch-${index}-${chIdx}`;
       return `
-        <li class="list-group-item option-item cursor-pointer">
+        <li class="list-group-item list-row option-item cursor-pointer">
           <input class="form-check-input me-1" type="checkbox" id="${chId}" value="${ch.value}" ${ch.value == "disabled-chapter"? "disabled = true":""}><!--checked-->
           <label class="form-check-label ${subject.file == "DBMS/Biochemestry2.json"?"chapters-ltr":""}" for="${chId}">${ch.label}</label>
         </li>
@@ -134,7 +134,7 @@ function renderSubjectsMenu(subjects) {
     const yearsHtml = subject.years.map((year, yIdx) => {
       const yId = `year-${index}-${yIdx}`;
       return `
-        <li class="list-group-item option-item cursor-pointer">
+        <li class="list-group-item list-row option-item cursor-pointer">
           <input class="form-check-input me-1" type="radio" name="examYear_${index}" id="${yId}" value="${year}">
           <label class="form-check-label" for="${yId}">دورة ${year}</label>
         </li>
@@ -143,20 +143,25 @@ function renderSubjectsMenu(subjects) {
 
     return `
       <li class="list-group-item option-item cursor-pointer">
-        <input class="form-check-input me-1" type="radio" name="subjectRadio" id="${subjectRadioId}" value="${subject.value}" data-file="${subject.file}"><!--${index === 0 ? "checked" : ""}-->
-        <label class="form-check-label" for="${subjectRadioId}">
-          ${subject.title}
-          <img src="Images/Logos/dropdown.png" class= "dropdown-icon ${(subject.file ==="not-exist")?"d-none":""}"  type="button" data-bs-toggle="collapse" data-bs-target="#${subSubjectId}" aria-expanded="false" aria-controls="${subSubjectId}">
+      <div class="list-row">
+        <input class="form-check-input me-1" type="radio" name="subjectRadio" id="${subjectRadioId}" value="${subject.value}" data-file="${subject.file}">&nbsp;&nbsp;<!--${index === 0 ? "checked" : ""}-->
+        <label class="form-check-label" data-bs-toggle="${(subject.file ==="not-exist")?"" : "collapse"}" data-bs-target="#${subSubjectId}" aria-expanded="false" aria-controls="${subSubjectId}" for="${subjectRadioId}">
+          <span>${subject.title}</span>
+          <img src="Images/Logos/dropdown.png" class= "dropdown-icon ${(subject.file == "not-exist") ? "d-none":""}" />
         </label>
+      </div>
 
         <ul class="list-group collapse" id="${subSubjectId}">
           <!-- حسب كل فصل -->
           <li class="list-group-item option-item cursor-pointer">
-            <input class="form-check-input me-1 ${(!Array.isArray(subject.chapters) || subject.chapters.length === 0)?"chapter-not-exist":""}" type="radio" name="filterMode_${index}" id="${chapterModeId}" value="chapters"><!--checked-->
-            <label class="form-check-label" for="${chapterModeId}">
-              حسب كل فصل
-              <img src="Images/Logos/dropdown.png" class= "dropdown-icon ${(!Array.isArray(subject.chapters) || subject.chapters.length === 0)?"d-none":""}" type="button" data-bs-toggle="collapse" data-bs-target="#${chaptersCollapseId}" aria-expanded="false" aria-controls="${chaptersCollapseId}">
-            </label>
+            <div class="list-row">
+              <input class="form-check-input me-1 ${(!Array.isArray(subject.chapters) || subject.chapters.length === 0)?"chapter-not-exist":""}" type="radio" name="filterMode_${index}" id="${chapterModeId}" value="chapters"><!--checked-->
+              <label class="form-check-label" for="${chapterModeId}" data-bs-toggle="collapse" data-bs-target="#${chaptersCollapseId}" aria-expanded="false" aria-controls="${chaptersCollapseId}">
+                <span>حسب كل فصل</span>
+                <img src="Images/Logos/dropdown.png" class= "dropdown-icon ${(!Array.isArray(subject.chapters) || subject.chapters.length === 0)?"d-none":""}">
+              </label>
+
+            </div>
 
             <ul class="list-group  collapse" id="${chaptersCollapseId}">
               ${chaptersHtml}
@@ -165,11 +170,13 @@ function renderSubjectsMenu(subjects) {
 
           <!-- دورات كاملة -->
           <li class="list-group-item option-item cursor-pointer">
-            <input class="form-check-input me-1 ${(!Array.isArray(subject.years) || subject.years.length === 0)?"year-not-exist":""}" type="radio" name="filterMode_${index}" id="${yearModeId}" value="years">
-            <label class="form-check-label" for="${yearModeId}">
-              دورات كاملة
-              <img src="Images/Logos/dropdown.png" class= "dropdown-icon ${(!Array.isArray(subject.years) || subject.years.length === 0)?"d-none":""}" type="button" data-bs-toggle="collapse" data-bs-target="#${yearsCollapseId}" aria-expanded="false" aria-controls="${yearsCollapseId}">
-            </label>
+            <div class ="list-row">
+              <input class="form-check-input me-1 ${(!Array.isArray(subject.years) || subject.years.length === 0)?"year-not-exist":""}" type="radio" name="filterMode_${index}" id="${yearModeId}" value="years">
+              <label class="form-check-label" for="${yearModeId}" data-bs-toggle="collapse" data-bs-target="#${yearsCollapseId}" aria-expanded="false" aria-controls="${yearsCollapseId}">
+                <span>دورات كاملة</span>
+                <img src="Images/Logos/dropdown.png" class= "dropdown-icon ${(!Array.isArray(subject.years) || subject.years.length === 0)?"d-none":""}">
+              </label>
+            </div>
 
             <ul class="list-group collapse" id="${yearsCollapseId}">
               ${yearsHtml}
@@ -181,9 +188,11 @@ function renderSubjectsMenu(subjects) {
   }).join("");
 
   container.innerHTML = `
-    <h5>
-      اختر المادة
-      <img src="Images/Logos/dropdown.png" class= "dropdown-icon" type="button" data-bs-toggle="collapse" data-bs-target="#MainSubject" aria-expanded="false" aria-controls="MainSubject">
+    <h5 class = "list-row" data-bs-toggle="collapse" data-bs-target="#MainSubject" aria-expanded="false" aria-controls="MainSubject">
+      <label class = "form-check-label">
+          <span>اختر المادة</span>
+          <img src="Images/Logos/dropdown.png" class= "dropdown-icon">
+      </label>
     </h5>
     <ul class="list-group collapse" id="MainSubject">
       ${subjectsHtml}
