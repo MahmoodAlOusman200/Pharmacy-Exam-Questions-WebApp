@@ -345,7 +345,6 @@ async function GetQuestions(FileName, filter = {}) {
             }
         }
     }
-
     const response = await fetch(FileName.concat("?v=" + Date.now().toString()));
 
     if (!response.ok) {
