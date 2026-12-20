@@ -5,12 +5,12 @@
     "year": 2026,
     "question": "DNA polymerase function:",
     "options": [
-      "Adds nucleotides in 3'→5'",
       "Adds nucleotides in 5'→3'",
+      "Adds nucleotides in 3'→5'",
       "Remove mismatched nuleotids in 5'→3'",
       "Unwinds the DNA double helix"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "page": "سلايد 24 من المقرر, الصورة A",
     "image": null
   },
