@@ -25,7 +25,8 @@ const subjectsData = [
     title: "Biochemestry 2",
     file: "DBMS/Biochemestry2.json",
     chapters: [
-      { value: "Storage and Expression of Genetic Information", label: "Storage and Expression of Genetic Information" },
+      { value: "disabled-chapter", label: "Storage and Expression of Genetic Information" },
+      { value: "Steps in DNA Synthesis", label: "Steps in DNA Synthesis" },
       { value: "RNA", label: "RNA" },
       { value: "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)", label: "Fatty Acid and Triacylglycerol Metabolism" },
       { value: "Plasma Lipoproteins", label: "Plasma Lipoproteins" },
@@ -346,7 +347,7 @@ async function GetQuestions(FileName, filter = {}) {
         }
     }
     
-    const response = await fetch(FileName.concat("?v=" + Date.now().toString()));
+    const response = await fetch(FileName);
 
     if (!response.ok) {
         throw new Error(`تعذر تحميل ملف JSON: ${FileName}`);

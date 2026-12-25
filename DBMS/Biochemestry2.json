@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "chapter": "Storage and Expression of Genetic Information",
+    "chapter": "Steps in DNA Synthesis",
     "year": 2026,
     "question": "DNA polymerase function:",
     "options": [
@@ -16,7 +16,7 @@
   },
   {
     "id": 2,
-    "chapter": "Storage and Expression of Genetic Information",
+    "chapter": "Steps in DNA Synthesis",
     "year": 2026,
     "question": "Which of the following histones is not found inside the nucleosome core?",
     "options": [
@@ -31,7 +31,7 @@
   },
   {
     "id": 3,
-    "chapter": "Storage and Expression of Genetic Information",
+    "chapter": "Steps in DNA Synthesis",
     "year": 2026,
     "question": "The enzyme responsible for unwinding DNA:",
     "options": [
