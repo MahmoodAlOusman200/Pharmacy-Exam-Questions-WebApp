@@ -43,15 +43,22 @@ const subjectsData = [
     years: [2026,2025,2024]
   },
   {
-    value: "Immunity",
+    value: "Immunology",
     title: "مناعة",
-    file: "not-exist",
+    file: "DBMS/Immunology.json",
     chapters: [
-      { value: "Chapter1", label: "الفصل 1" },
-      { value: "Chapter2", label: "الفصل 2" },
-      { value: "Chapter3", label: "الفصل 3" }
+      { value: "المناعة", label: "المناعة" },
+      { value: "المناعة الطبيعية أو البدئية", label: "المناعة الطبيعية أو البدئية" },
+      { value: "المناعة المكتسبة", label: "المناعة المكتسبة" },
+      { value: "واسمات الذات", label: "واسمات الذات" },
+      { value: "الأضداد والغلوبولينات المناعية", label: "الأضداد والغلوبولينات المناعية" },
+      { value: "جهاز المتممة", label: "جهاز المتممة" },
+      { value: "فرط الحساسية", label: "فرط الحساسية" },
+      { value: "الاختبارات المناعية-الجزءالأول", label: "الاختبارات المناعية-الجزء الأول" },
+      { value: "الاختبارات المناعية-الجزءالثاني", label: "الاختبارات المناعية-الجزء االثاني" },
+      { value: "اضطرابات عوز المناعة", label: "اضطرابات عوز المناعة" },
     ],
-    years: []
+    years: [2026]
   },
   {
     value: "Thalilia",
