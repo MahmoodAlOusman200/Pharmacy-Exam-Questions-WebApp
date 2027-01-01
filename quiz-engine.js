@@ -83,14 +83,18 @@ const subjectsData = [
     years: [2022,2021]
   },
   {
-    value: "Thech",
+    value: "Microbiology1",
     title: "أحياء دقيقة 1",
-    file: "not-exist",
+    file: "DBMS/Microbiology1.json",
     chapters: [
-      { value: "Chapter1", label: "الفصل 1" },
-      { value: "Chapter2", label: "الفصل 2" },
+      { value: "مفصليات الأرجل", label: "مفصليات الأرجل" },
+      { value: "الفطور", label: "الفطور" },
+      { value: "الأمراض الفطرية", label: "الأمراض الفطرية" },
+      { value: "الرشاشية", label: "الرشاشية" },
+      { value: "داء المبيضات", label: "داء المبيضات" },
+      { value: "ملحق محاضرة الفطريات", label: "ملحق محاضرة الفطريات" }
     ],
-    years: [2022,2021]
+    years: []
   }
 ];
 
