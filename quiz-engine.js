@@ -31,7 +31,8 @@ const subjectsData = [
       { value: "Fatty Acid and Triacylglycerol Metabolism (including Cholesterol & Hormones)", label: "Fatty Acid and Triacylglycerol Metabolism" },
       { value: "Plasma Lipoproteins", label: "Plasma Lipoproteins" },
       { value: "Vitamins", label: "Vitamins" },
-      { value: "disabled-chapter", label: "Metabolism of Dietary Lipids" }
+      { value: "disabled-chapter", label: "Metabolism of Dietary Lipids" },
+      { value: "disabled-chapter", label: "Endocrine System" },
     ],
     years: [2026]
   },
@@ -57,20 +58,30 @@ const subjectsData = [
       { value: "الاختبارات المناعية-الجزءالأول", label: "الاختبارات المناعية-الجزء الأول" },
       { value: "الاختبارات المناعية-الجزءالثاني", label: "الاختبارات المناعية-الجزء االثاني" },
       { value: "اضطرابات عوز المناعة", label: "اضطرابات عوز المناعة" },
+      { value: "disabled-chapter", label: "زراعة الأعضاء" },
+
     ],
     years: [2026,2025,2024]
   },
   {
-    value: "Thalilia",
-    title: "كيمياء تحليلية2",
-    file: "not-exist",
+    value: "AnalyticalChemistry2.json",
+    title: "كيمياء تحليلية 2",
+    file: "DBMS/AnalyticalChemistry2.json",
     chapters: [
-      { value: "Chapter1", label: "الفصل 1" },
-      { value: "Chapter2", label: "الفصل 2" },
-      { value: "Chapter3", label: "الفصل 3" },
-      { value: "disabled-chapter", label: "الفصل 4" }
+      { value: "قواعد العمل و الأمان في المخبر", label: "قواعد العمل و الأمان في المخبر" },
+      { value: "مدخل إلى الكيمياء التحليلية 2", label: "مدخل إلى الكيمياء التحليلية 2" },
+      { value: "مقياس الطيف الضوئي", label:"مقياس الطيف الضوئي" },
+      { value: "معايرات التعقيد", label: "معايرات التعقيد" },
+      { value: "disabled-chapter", label: "قساوة الماء" },
+      { value: "الاستخلاص بالمذيبات لفصل الفلزات", label: "الاستخلاص بالمذيبات لفصل الفلزات" },
+      { value: "التبادل الأيوني", label: "التبادل الأيوني" },
+      { value: "disabled-chapter", label: "مدخل إلى طرائق الكروماتوغرافيا" },
+      { value: "الكروماتوغرافيا المستوية", label: "الكروماتوغرافيا المستوية" },
+      { value: "الكروماتوغرافيا الغازية", label: "الكروماتوغرافيا الغازية"},
+      { value: "الكروماتوغرافيا السائلة عالية الأداء", label: "الكروماتوغرافيا السائلة عالية الأداء" },
+      { value: "الرحلان الكهربائي", label: "الرحلان الكهربائي" }, 
     ],
-    years: [2022]
+    years: [2026]
   },
   {
     value: "Thech",
